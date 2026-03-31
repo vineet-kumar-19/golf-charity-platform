@@ -1,0 +1,12 @@
+▲ Next.js 16.2.1 (Turbopack)
+- Local:         http://localhost:3001
+- Network:       http://192.168.56.1:3001
+- Environments: .env.local
+✓ Ready in 406ms
+
+ GET / 500 in 207ms (next.js: 106ms, application-code: 101ms)
+ GET /charities 500 in 498ms (next.js: 492ms, application-code: 7ms)
+ GET /login 500 in 415ms (next.js: 411ms, application-code: 5ms)
+ GET /signup 500 in 422ms (next.js: 417ms, application-code: 4ms)
+ GET /dashboard 500 in 517ms (next.js: 512ms, application-code: 4ms)
+ GET /admin 500 in 322ms (next.js: 318ms, application-code: 4ms)

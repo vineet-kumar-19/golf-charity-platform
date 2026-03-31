@@ -1,0 +1,139 @@
+[
+  {
+    "route": "/signup",
+    "firstLoadUncompressedJsBytes": 1014414,
+    "firstLoadChunkPaths": [
+      ".vercel-build\\static\\chunks\\0fgxrco1f4ts9.js",
+      ".vercel-build\\static\\chunks\\0d3shmwh5_nmn.js",
+      ".vercel-build\\static\\chunks\\0mawmap~w.6n6.js",
+      ".vercel-build\\static\\chunks\\0j7h_7y5xiees.js",
+      ".vercel-build\\static\\chunks\\0ld5gb-7c~~j5.js",
+      ".vercel-build\\static\\chunks\\0wt-a9e5s27mh.js",
+      ".vercel-build\\static\\chunks\\0j841nv2d2dk2.js",
+      ".vercel-build\\static\\chunks\\177r.xkmybcoo.js",
+      ".vercel-build\\static\\chunks\\0ze4gu236oq96.js",
+      ".vercel-build\\static\\chunks\\0g9a-2.hgqxya.js",
+      ".vercel-build\\static\\chunks\\15d4cmp.rc0z0.js",
+      ".vercel-build\\static\\chunks\\0sd0l~_9tug0c.js",
+      ".vercel-build\\static\\chunks\\0pqt~8bl3ukh4.js",
+      ".vercel-build\\static\\chunks\\turbopack-0veeouplfd.mq.js"
+    ]
+  },
+  {
+    "route": "/login",
+    "firstLoadUncompressedJsBytes": 934437,
+    "firstLoadChunkPaths": [
+      ".vercel-build\\static\\chunks\\0fgxrco1f4ts9.js",
+      ".vercel-build\\static\\chunks\\0d3shmwh5_nmn.js",
+      ".vercel-build\\static\\chunks\\0mawmap~w.6n6.js",
+      ".vercel-build\\static\\chunks\\0j7h_7y5xiees.js",
+      ".vercel-build\\static\\chunks\\0ld5gb-7c~~j5.js",
+      ".vercel-build\\static\\chunks\\0j_44g.lg7y4x.js",
+      ".vercel-build\\static\\chunks\\0j841nv2d2dk2.js",
+      ".vercel-build\\static\\chunks\\0ze4gu236oq96.js",
+      ".vercel-build\\static\\chunks\\0g9a-2.hgqxya.js",
+      ".vercel-build\\static\\chunks\\15d4cmp.rc0z0.js",
+      ".vercel-build\\static\\chunks\\0sd0l~_9tug0c.js",
+      ".vercel-build\\static\\chunks\\0pqt~8bl3ukh4.js",
+      ".vercel-build\\static\\chunks\\turbopack-0veeouplfd.mq.js"
+    ]
+  },
+  {
+    "route": "/",
+    "firstLoadUncompressedJsBytes": 718267,
+    "firstLoadChunkPaths": [
+      ".vercel-build\\static\\chunks\\0fgxrco1f4ts9.js",
+      ".vercel-build\\static\\chunks\\0d3shmwh5_nmn.js",
+      ".vercel-build\\static\\chunks\\14vz7_h0di.w..js",
+      ".vercel-build\\static\\chunks\\0.7-s9wf-m_cm.js",
+      ".vercel-build\\static\\chunks\\0kikl862bl_y-.js",
+      ".vercel-build\\static\\chunks\\0ze4gu236oq96.js",
+      ".vercel-build\\static\\chunks\\0g9a-2.hgqxya.js",
+      ".vercel-build\\static\\chunks\\15d4cmp.rc0z0.js",
+      ".vercel-build\\static\\chunks\\0sd0l~_9tug0c.js",
+      ".vercel-build\\static\\chunks\\0pqt~8bl3ukh4.js",
+      ".vercel-build\\static\\chunks\\turbopack-0veeouplfd.mq.js"
+    ]
+  },
+  {
+    "route": "/charities",
+    "firstLoadUncompressedJsBytes": 706160,
+    "firstLoadChunkPaths": [
+      ".vercel-build\\static\\chunks\\0fgxrco1f4ts9.js",
+      ".vercel-build\\static\\chunks\\0d3shmwh5_nmn.js",
+      ".vercel-build\\static\\chunks\\0mawmap~w.6n6.js",
+      ".vercel-build\\static\\chunks\\0j7h_7y5xiees.js",
+      ".vercel-build\\static\\chunks\\0ld5gb-7c~~j5.js",
+      ".vercel-build\\static\\chunks\\14-w3n~01q4on.js",
+      ".vercel-build\\static\\chunks\\0ze4gu236oq96.js",
+      ".vercel-build\\static\\chunks\\0g9a-2.hgqxya.js",
+      ".vercel-build\\static\\chunks\\15d4cmp.rc0z0.js",
+      ".vercel-build\\static\\chunks\\0sd0l~_9tug0c.js",
+      ".vercel-build\\static\\chunks\\0pqt~8bl3ukh4.js",
+      ".vercel-build\\static\\chunks\\turbopack-0veeouplfd.mq.js"
+    ]
+  },
+  {
+    "route": "/charities/[slug]",
+    "firstLoadUncompressedJsBytes": 685926,
+    "firstLoadChunkPaths": [
+      ".vercel-build\\static\\chunks\\0fgxrco1f4ts9.js",
+      ".vercel-build\\static\\chunks\\0d3shmwh5_nmn.js",
+      ".vercel-build\\static\\chunks\\0mawmap~w.6n6.js",
+      ".vercel-build\\static\\chunks\\0j7h_7y5xiees.js",
+      ".vercel-build\\static\\chunks\\0ld5gb-7c~~j5.js",
+      ".vercel-build\\static\\chunks\\0ze4gu236oq96.js",
+      ".vercel-build\\static\\chunks\\0g9a-2.hgqxya.js",
+      ".vercel-build\\static\\chunks\\15d4cmp.rc0z0.js",
+      ".vercel-build\\static\\chunks\\0sd0l~_9tug0c.js",
+      ".vercel-build\\static\\chunks\\0pqt~8bl3ukh4.js",
+      ".vercel-build\\static\\chunks\\turbopack-0veeouplfd.mq.js"
+    ]
+  },
+  {
+    "route": "/admin",
+    "firstLoadUncompressedJsBytes": 632630,
+    "firstLoadChunkPaths": [
+      ".vercel-build\\static\\chunks\\0fgxrco1f4ts9.js",
+      ".vercel-build\\static\\chunks\\0d3shmwh5_nmn.js",
+      ".vercel-build\\static\\chunks\\0ld5gb-7c~~j5.js",
+      ".vercel-build\\static\\chunks\\0~qp0fvi_3pww.js",
+      ".vercel-build\\static\\chunks\\0ze4gu236oq96.js",
+      ".vercel-build\\static\\chunks\\0g9a-2.hgqxya.js",
+      ".vercel-build\\static\\chunks\\15d4cmp.rc0z0.js",
+      ".vercel-build\\static\\chunks\\0sd0l~_9tug0c.js",
+      ".vercel-build\\static\\chunks\\0pqt~8bl3ukh4.js",
+      ".vercel-build\\static\\chunks\\turbopack-0veeouplfd.mq.js"
+    ]
+  },
+  {
+    "route": "/dashboard",
+    "firstLoadUncompressedJsBytes": 626408,
+    "firstLoadChunkPaths": [
+      ".vercel-build\\static\\chunks\\0fgxrco1f4ts9.js",
+      ".vercel-build\\static\\chunks\\0d3shmwh5_nmn.js",
+      ".vercel-build\\static\\chunks\\0zaji.9tqk.ej.js",
+      ".vercel-build\\static\\chunks\\0ld5gb-7c~~j5.js",
+      ".vercel-build\\static\\chunks\\0ze4gu236oq96.js",
+      ".vercel-build\\static\\chunks\\0g9a-2.hgqxya.js",
+      ".vercel-build\\static\\chunks\\15d4cmp.rc0z0.js",
+      ".vercel-build\\static\\chunks\\0sd0l~_9tug0c.js",
+      ".vercel-build\\static\\chunks\\0pqt~8bl3ukh4.js",
+      ".vercel-build\\static\\chunks\\turbopack-0veeouplfd.mq.js"
+    ]
+  },
+  {
+    "route": "/_not-found",
+    "firstLoadUncompressedJsBytes": 548249,
+    "firstLoadChunkPaths": [
+      ".vercel-build\\static\\chunks\\0fgxrco1f4ts9.js",
+      ".vercel-build\\static\\chunks\\0d3shmwh5_nmn.js",
+      ".vercel-build\\static\\chunks\\0ze4gu236oq96.js",
+      ".vercel-build\\static\\chunks\\0g9a-2.hgqxya.js",
+      ".vercel-build\\static\\chunks\\15d4cmp.rc0z0.js",
+      ".vercel-build\\static\\chunks\\0sd0l~_9tug0c.js",
+      ".vercel-build\\static\\chunks\\0pqt~8bl3ukh4.js",
+      ".vercel-build\\static\\chunks\\turbopack-0veeouplfd.mq.js"
+    ]
+  }
+]

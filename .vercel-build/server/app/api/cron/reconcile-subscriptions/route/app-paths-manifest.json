@@ -1,0 +1,3 @@
+{
+  "/api/cron/reconcile-subscriptions/route": "app/api/cron/reconcile-subscriptions/route.js"
+}

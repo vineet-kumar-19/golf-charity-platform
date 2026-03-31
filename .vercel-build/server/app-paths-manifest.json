@@ -1,0 +1,17 @@
+{
+  "/(app)/dashboard/page": "app/(app)/dashboard/page.js",
+  "/(auth)/login/page": "app/(auth)/login/page.js",
+  "/(auth)/signup/page": "app/(auth)/signup/page.js",
+  "/(marketing)/charities/[slug]/page": "app/(marketing)/charities/[slug]/page.js",
+  "/(marketing)/charities/page": "app/(marketing)/charities/page.js",
+  "/(marketing)/page": "app/(marketing)/page.js",
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/admin/page": "app/admin/page.js",
+  "/api/auth/register/route": "app/api/auth/register/route.js",
+  "/api/cron/monthly-draw/route": "app/api/cron/monthly-draw/route.js",
+  "/api/cron/reconcile-subscriptions/route": "app/api/cron/reconcile-subscriptions/route.js",
+  "/api/stripe/webhook/route": "app/api/stripe/webhook/route.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/page": "app/page.js"
+}

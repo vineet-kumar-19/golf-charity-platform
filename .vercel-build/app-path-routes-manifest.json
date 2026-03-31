@@ -1,0 +1,17 @@
+{
+  "/(app)/dashboard/page": "/dashboard",
+  "/(auth)/login/page": "/login",
+  "/(auth)/signup/page": "/signup",
+  "/(marketing)/charities/[slug]/page": "/charities/[slug]",
+  "/(marketing)/charities/page": "/charities",
+  "/(marketing)/page": "/",
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/admin/page": "/admin",
+  "/api/auth/register/route": "/api/auth/register",
+  "/api/cron/monthly-draw/route": "/api/cron/monthly-draw",
+  "/api/cron/reconcile-subscriptions/route": "/api/cron/reconcile-subscriptions",
+  "/api/stripe/webhook/route": "/api/stripe/webhook",
+  "/favicon.ico/route": "/favicon.ico",
+  "/page": "/"
+}
