@@ -125,11 +125,12 @@ stripe listen --forward-to http://localhost:3000/api/stripe/webhook
 1. Create a new Vercel project from this repo.
 2. Add the same environment variables used locally.
 3. Set the app URL in `NEXT_PUBLIC_APP_URL`.
-4. Keep `ENABLE_STRIPE_BILLING=false` for the current demo billing deployment.
-5. In Supabase Auth, configure:
+4. Leave Vercel's `Output Directory` setting empty so it uses the default Next.js `.next` build output.
+5. Keep `ENABLE_STRIPE_BILLING=false` for the current demo billing deployment.
+6. In Supabase Auth, configure:
    - site URL
    - redirect URLs
-6. If you enable Stripe later, point the webhook to:
+7. If you enable Stripe later, point the webhook to:
    - `https://your-domain.vercel.app/api/stripe/webhook`
 
 ## Assumptions
